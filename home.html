@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Melek Websitesi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        header {
+            background: url('https://images.unsplash.com/photo-1522199710521-72d69614c702?auto=format&fit=crop&w=1350&q=80')
+                        center/cover no-repeat;
+            height: 50vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-shadow: 1px 1px 10px black;
+        }
+        .blog-img {
+        height: 250px;
+        object-fit: cover;
+        width: 100%;
+        }
+
+    </style>
+</head>
+<body onload="checkLogin()">
+
+<nav class="navbar navbar-dark bg-dark px-4">
+    <a class="navbar-brand text-white fw-bold">MELEK'in BLOGU</a>
+    <button class="btn btn-outline-light" onclick="logout()">ÇIKIŞ YAP</button>
+</nav>
+
+<header>
+    <h1 class="display-4 fw-bold">Melek'in Bloguna Hoş Geldin</h1>
+</header>
+
+<div class="container my-5">
+    <h2 class="mb-4">Hakkımda</h2>
+    <p class="lead">
+        Gezmeyi, yeni yerler keşfetmeyi ve bu keşiflerimi insanlarla paylaşmayı seven biriyim. 
+        Hem eğleniyor hem de gezdiğim bölgeler hakkında sizlere faydalı bilgiler sunmaya çalışıyorum. 
+        Amacım; gördüğüm güzellikleri, tarihi yapıları, manzaraları ve deneyimlerimi herkesin keyifle okuyabileceği bir şekilde aktarmak. 
+        Bu blogda hem benim gözümden gezi hikâyeleri bulacak hem de gideceğiniz yerler için küçük rehberler edineceksiniz.
+    </p>
+
+    <hr>
+
+    <h3 class="mt-4">Blog Kartları</h3>
+
+    <div class="row">
+
+        <div class="col-md-4">
+            <div class="card shadow mb-3">
+                <img src="assets/images/blog1.jpeg" class="card-img-top blog-img">
+                <div class="card-body">
+                    <h5 class="card-title">Atatürk Üniversitesi Kampüs Gezintisi</h5>
+                    <p class="card-text">Atatürk Üniversitesi kampüsü; Öğrenci Merkezi, kafeler ve kortlar ile öğrencilerin zaman geçirebileceği harika alanlar sunar.
+                    Öğrenci Merkezi'nde bowling, bilardo ve ders çalışma alanları bulunur. Kampüs içi ve dışındaki kafeler öğrencilerin sosyalleşmesi için idealdir.
+                    Kortlar da spor aktiviteleri için her zaman canlı ve enerji doludur.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow mb-3">
+                <img src="assets/images/blog2.jpg" class="card-img-top blog-img">
+                <div class="card-body">
+                    <h5 class="card-title">Erzurum'da Gitmeniz Gereken Lokasyonlar</h5>
+                    <p class="card-text">Erzurum'da mutlaka görülmesi gereken yerler arasında Palandöken Dağı, Kongre Caddesi, Erzurum Kalesi 
+                    ve Çifte Minareli Medrese bulunur. Palandöken eşsiz manzarası ve kayak deneyimiyle ünlüdür. 
+                    Kongre Caddesi cağ kebapçılar ile meşhurdur. Tarihi yapıların zirvesi olan Erzurum Kalesi ve 
+                    Çifte Minareli Medrese ise şehrin tarihi kimliğini yansıtır.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow mb-3">
+                <img src="assets/images/blog3.jpg" class="card-img-top blog-img">
+                <div class="card-body">
+                    <h5 class="card-title">🕌 İstanbul Gezisi – Tarih, Manzara ve Büyüleyici Bir Şehir Deneyimi</h5>
+                    <p class="card-text">                    İstanbul, Ayasofya ve Sultanahmet gibi tarihi yapılarıyla büyülerken, Boğaz manzarasıyla da unutulmaz bir deneyim sunar. 
+                    Kapalıçarşı’nın renkli atmosferi, Galata Kulesi’nin manzarası ve Kız Kulesi’nin masalsı görüntüsüyle şehir tam bir kültür mozaiğidir.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
